@@ -14,7 +14,7 @@
 
 ## Project Description
 
-Timeless is a dating application that utilizes a unique "time gifting" system to encourage more meaningful and intentional communication between users. Users are given a limited amount of "time" to spend on sending and receiving messages, creating a sense of value and urgency around each interaction. The app also incorporates location-based matching algorithms, advanced security measures, and a range of engaging features to enhance the overall user experience. Overall, Timeless aims to foster genuine connections and promote a more intentional approach to online dating.
+E-mall is an online platform that allows verified sellers to list their products and enables customers to easily view and compare similar products across multiple websites. By scraping verified seller websites, E-mall ensures that only high-quality products are displayed to customers, and customers can receive personalized experiences based on their search history. Sellers can benefit from the platform by receiving analytics on customer behavior, while customers can view competitor prices on a given product, enabling them to make informed purchasing decisions. E-mall aims to offer hassle-free shopping and selling experiences to customers and sellers, respectively.
 
 ## Project Methodology
 
