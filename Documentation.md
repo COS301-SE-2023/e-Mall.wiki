@@ -37,7 +37,7 @@ Key features of our Agile approach during this project include:
 
 ### Software Requirements Specification
 
--[SRS](https://www.overleaf.com/4334476151tprspyxymvcd)
+- [SRS](https://www.overleaf.com/4334476151tprspyxymvcd)
 
 ### Architecture
 
