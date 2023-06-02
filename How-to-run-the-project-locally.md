@@ -4,7 +4,7 @@ Before running the project, make sure you have the following prerequisites insta
 
 - Docker: [Download and Install Docker](https://www.docker.com/products/docker-desktop/)
 
-- Env files: [Please email for files](syntax.sharks@gmail.com)
+- Env files: [Please email for files](mailto:syntax.sharks@gmail.com)
 
 # Installation
 
