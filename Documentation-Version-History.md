@@ -11,6 +11,9 @@
 - [Project Management](#project-management)
 - [Team](#team)
 
+## Project Overview
+
+- [Overview](https://docs.google.com/presentation/d/1a1ZBILudWRrTAQwFFxaBnsN8E9r472aK/edit?usp=sharing&ouid=103477676275821978134&rtpof=true&sd=true) 
 
 ## Design
 
